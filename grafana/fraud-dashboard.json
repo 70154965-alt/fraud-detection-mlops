@@ -1,0 +1,21 @@
+﻿{
+  "title": "Fraud Detection API Monitoring",
+  "schemaVersion": 38,
+  "version": 1,
+  "panels": [
+    {
+      "id": 1,
+      "title": "Total Prediction Requests",
+      "type": "stat",
+      "targets": [{ "expr": "fraud_requests_total" }],
+      "gridPos": { "x": 0, "y": 0, "w": 12, "h": 6 }
+    },
+    {
+      "id": 2,
+      "title": "Total Fraudulent Predictions",
+      "type": "stat",
+      "targets": [{ "expr": "fraud_predictions_total" }],
+      "gridPos": { "x": 12, "y": 0, "w": 12, "h": 6 }
+    }
+  ]
+}
